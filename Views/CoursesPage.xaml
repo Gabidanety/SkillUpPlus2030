@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.CoursesPage"
+             Title="Cursos"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="14">
+            <Label Text="Cursos e Trilhas" FontSize="26" FontAttributes="Bold" />
+            <Label Text="Escolha uma trilha de requalificação profissional." TextColor="#737891" />
+
+            <Entry x:Name="SearchEntry" Placeholder="Buscar por nome ou palavra-chave..." TextChanged="OnFilterChanged" />
+
+            <Picker x:Name="CategoryPicker" Title="Filtrar por trilha" SelectedIndexChanged="OnFilterChanged">
+                <Picker.Items>
+                    <x:String>Todas</x:String>
+                    <x:String>Inteligência Artificial</x:String>
+                    <x:String>Tecnologia</x:String>
+                    <x:String>Sustentabilidade</x:String>
+                    <x:String>Gestão e Soft Skills</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <VerticalStackLayout x:Name="CourseList" Spacing="12" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

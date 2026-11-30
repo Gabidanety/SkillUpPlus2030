@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:views="clr-namespace:SkillUpPlus2030.Views"
+       x:Class="SkillUpPlus2030.AppShell"
+       FlyoutBehavior="Flyout"
+       FlyoutBackgroundColor="white"
+       Shell.BackgroundColor="#6558D3"
+       Shell.ForegroundColor="#20243A"
+       Shell.TitleColor="white"
+       Shell.TabBarBackgroundColor="White"
+       Shell.TabBarForegroundColor="#6558D3"
+       Shell.TabBarTitleColor="#6558D3"
+       Shell.TabBarUnselectedColor="#737891">
+
+    <Shell.FlyoutHeader>
+        <VerticalStackLayout Padding="20,36,20,20" BackgroundColor="#6558D3" Spacing="4">
+            <Label Text="SkillUpPlus 2030+" TextColor="White" FontSize="22" FontAttributes="Bold" />
+            <Label Text="Requalificação Digital • ODS 4, 8, 9 e 10" TextColor="#E5E1FF" FontSize="12" />
+        </VerticalStackLayout>
+    </Shell.FlyoutHeader>
+
+    <FlyoutItem Title="Navegação Principal" FlyoutDisplayOptions="AsMultipleItems">
+        <Tab Title="Início">
+            <ShellContent Title="Início" ContentTemplate="{DataTemplate views:HomePage}" Route="home" />
+        </Tab>
+        <Tab Title="Cursos">
+            <ShellContent Title="Cursos" ContentTemplate="{DataTemplate views:CoursesPage}" Route="courses" />
+        </Tab>
+        <Tab Title="Progresso">
+            <ShellContent Title="Progresso" ContentTemplate="{DataTemplate views:ProgressPage}" Route="progress" />
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Autoavaliação">
+        <ShellContent Title="Autoavaliação" ContentTemplate="{DataTemplate views:AssessmentPage}" Route="assessment" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Meu Perfil">
+        <ShellContent Title="Meu Perfil" ContentTemplate="{DataTemplate views:ProfilePage}" Route="profile" />
+    </FlyoutItem>
+
+    <MenuItem Text="Sair da conta" Clicked="OnLogoutClicked" />
+
+</Shell>

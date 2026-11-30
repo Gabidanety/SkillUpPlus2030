@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.CourseDetailPage"
+             Title="Detalhes do Curso"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="16">
+
+            <Border x:Name="Hero" BackgroundColor="#6558D3" Padding="22" StrokeThickness="0" StrokeShape="RoundRectangle 22">
+                <VerticalStackLayout Spacing="6">
+                    <Label x:Name="IconLabel" Text="📘" FontSize="40" />
+                    <Label x:Name="TitleLabel" Text="Curso" TextColor="White" FontSize="23" FontAttributes="Bold" />
+                    <Label x:Name="MetaLabel" Text="" TextColor="#E9E5FF" FontSize="13" />
+                    <Label x:Name="OdsLabel" Text="" TextColor="White" FontSize="12" FontAttributes="Bold" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Sobre o curso" FontSize="18" FontAttributes="Bold" />
+                    <Label x:Name="DescriptionLabel" TextColor="#4A4F68" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Módulos da trilha" FontSize="18" FontAttributes="Bold" />
+                    <VerticalStackLayout x:Name="LessonList" Spacing="6" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Progresso neste curso" FontSize="18" FontAttributes="Bold" />
+                    <ProgressBar x:Name="CourseProgressBar" Progress="0" ProgressColor="#13B8A6" />
+                    <Label x:Name="ProgressLabel" Text="0% concluído" FontAttributes="Bold" TextColor="#13B8A6" />
+
+                    <Button x:Name="EnrollButton" Text="Inscrever-se no curso" Clicked="OnEnrollClicked" />
+                    <Button x:Name="AdvanceButton" Text="Concluir próxima etapa (+25%)" BackgroundColor="#13B8A6" Clicked="OnAdvanceClicked" />
+                    <Button x:Name="CompleteButton" Text="Marcar curso como concluído (100%)" BackgroundColor="#20243A" Clicked="OnCompleteClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

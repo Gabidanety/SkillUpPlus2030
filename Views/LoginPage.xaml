@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.LoginPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="28,48" Spacing="18" VerticalOptions="Center">
+            <Label Text="SkillUp+" FontSize="38" FontAttributes="Bold" TextColor="#6558D3" HorizontalTextAlignment="Center" />
+            <Label Text="2030+  |  O Futuro do Trabalho" FontSize="14" TextColor="#737891" HorizontalTextAlignment="Center" />
+
+            <Border BackgroundColor="White" StrokeThickness="0" Padding="22" StrokeShape="RoundRectangle 22">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Acesse sua conta" FontSize="22" FontAttributes="Bold" />
+                    <Label Text="Entre para acompanhar suas trilhas de requalificação digital." TextColor="#737891" FontSize="13" />
+
+                    <Entry x:Name="EmailEntry" Placeholder="E-mail" Keyboard="Email" />
+                    <Entry x:Name="PasswordEntry" Placeholder="Senha" IsPassword="True" />
+
+                    <Label x:Name="ErrorLabel" TextColor="#D93025" FontSize="13" IsVisible="False" />
+
+                    <Button Text="Entrar" Clicked="OnLoginClicked" />
+                    <Button Text="Criar nova conta" BackgroundColor="#EAE8FB" TextColor="#6558D3" Clicked="OnRegisterClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="#E7F7F3" StrokeThickness="0" Padding="14" StrokeShape="RoundRectangle 16">
+                <Label Text="Inclusão digital e aprendizado contínuo alinhados aos ODS 4, 8, 9 e 10 da ONU."
+                       HorizontalTextAlignment="Center" TextColor="#2B6E63" FontSize="12" />
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

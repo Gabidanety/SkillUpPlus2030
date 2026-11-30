@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.AssessmentPage"
+             Title="Autoavaliação"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="16">
+            <Label Text="Autoavaliação Profissional" FontSize="25" FontAttributes="Bold" />
+            <Label Text="Responda ao formulário para personalizar suas recomendações de trilhas." TextColor="#737891" />
+
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="1. Qual área mais desperta seu interesse?" FontAttributes="Bold" />
+                    <Picker x:Name="InterestPicker" Title="Escolha sua área">
+                        <Picker.Items>
+                            <x:String>Inteligência Artificial</x:String>
+                            <x:String>Tecnologia</x:String>
+                            <x:String>Sustentabilidade</x:String>
+                            <x:String>Gestão e Soft Skills</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label Text="2. Qual seu principal objetivo profissional?" FontAttributes="Bold" />
+                    <Picker x:Name="GoalPicker" Title="Selecione um objetivo">
+                        <Picker.Items>
+                            <x:String>Conseguir uma nova oportunidade</x:String>
+                            <x:String>Transição de carreira</x:String>
+                            <x:String>Crescer na área atual</x:String>
+                            <x:String>Incluir-se digitalmente</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label Text="3. Nível de confiança com ferramentas digitais (1 a 5)" FontAttributes="Bold" />
+                    <Picker x:Name="ConfidencePicker" Title="Selecione de 1 a 5">
+                        <Picker.Items>
+                            <x:String>1 - Iniciante (preciso de apoio)</x:String>
+                            <x:String>2 - Básico</x:String>
+                            <x:String>3 - Intermediário</x:String>
+                            <x:String>4 - Avançado</x:String>
+                            <x:String>5 - Muito confiante</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label Text="4. Tempo disponível por dia para estudar" FontAttributes="Bold" />
+                    <Entry x:Name="AvailabilityEntry" Placeholder="Ex.: 30 minutos por dia" />
+
+                    <Label x:Name="ErrorLabel" TextColor="#D93025" FontSize="13" IsVisible="False" />
+
+                    <Button Text="Salvar autoavaliação" Clicked="OnSaveClicked" Margin="0,6,0,0" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label x:Name="SavedLabel" Text="Os dados ficam salvos localmente no dispositivo." TextColor="#737891" FontSize="13" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

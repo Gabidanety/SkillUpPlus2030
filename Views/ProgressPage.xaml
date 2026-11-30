@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.ProgressPage"
+             Title="Progresso"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Label Text="Progresso e Linha do Tempo" FontSize="25" FontAttributes="Bold" />
+
+            <!-- Card Percentual Geral -->
+            <Border BackgroundColor="White" StrokeThickness="0" Padding="18" StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Percentual geral de estudos" FontSize="16" FontAttributes="Bold" />
+                        <Label x:Name="OverallLabel" Text="0%" Grid.Column="1" FontSize="20" FontAttributes="Bold" TextColor="#13B8A6" />
+                    </Grid>
+                    <ProgressBar x:Name="OverallBar" ProgressColor="#13B8A6" />
+                    <Grid ColumnDefinitions="*,*">
+                        <Label x:Name="StartedLabel" Text="0 cursos iniciados" TextColor="#737891" FontSize="13" />
+                        <Label x:Name="DoneLabel" Text="0 concluídos" Grid.Column="1" HorizontalTextAlignment="End" TextColor="#737891" FontSize="13" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Resumo da Autoavaliação e Interesses -->
+            <Border BackgroundColor="#EAE8FB" StrokeThickness="0" Padding="16" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="🧭 Perfil e Interesses Atuais" FontAttributes="Bold" TextColor="#4538A8" />
+                    <Label x:Name="AssessmentSummaryLabel" Text="Área: Tecnologia • Confiança: 3/5" TextColor="#20243A" FontSize="13" />
+                    <Button Text="Atualizar autoavaliação" BackgroundColor="#6558D3" FontSize="13" Padding="12,8" Clicked="OnOpenAssessmentClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Linha do Tempo Visual de Aprendizado -->
+            <Label Text="Linha do tempo de aprendizado" FontSize="19" FontAttributes="Bold" />
+            <VerticalStackLayout x:Name="Timeline" Spacing="0" />
+
+            <Label x:Name="EmptyLabel"
+                   Text="Você ainda não iniciou cursos. Acesse a aba Cursos para começar sua jornada!"
+                   TextColor="#737891"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,12" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

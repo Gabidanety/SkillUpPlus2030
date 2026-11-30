@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.HomePage"
+             Title="Início"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <!-- Boas-vindas -->
+            <Border BackgroundColor="#6558D3" Padding="20" StrokeThickness="0" StrokeShape="RoundRectangle 22">
+                <VerticalStackLayout Spacing="8">
+                    <Label x:Name="WelcomeLabel" Text="Olá! 👋" TextColor="White" FontSize="24" FontAttributes="Bold" />
+                    <Label x:Name="InterestTagLabel" Text="Trilha foco: Inteligência Artificial" TextColor="#E5E1FF" FontSize="13" />
+                    <Button Text="Explorar catálogo de cursos →" BackgroundColor="White" TextColor="#6558D3" Clicked="OnExploreClicked" Margin="0,4,0,0" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Progresso Geral -->
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="8">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Progresso geral nos estudos" FontSize="16" FontAttributes="Bold" />
+                        <Label x:Name="GeneralPercentLabel" Text="0%" Grid.Column="1" FontAttributes="Bold" TextColor="#13B8A6" FontSize="16" />
+                    </Grid>
+                    <ProgressBar x:Name="GeneralProgressBar" Progress="0" ProgressColor="#13B8A6" />
+                    <Grid ColumnDefinitions="*,*" Margin="0,4,0,0">
+                        <Label x:Name="CoursesCountLabel" Text="📚 0 em andamento" TextColor="#737891" FontSize="13" />
+                        <Label x:Name="CompletedCountLabel" Text="🏆 0 concluídos" Grid.Column="1" HorizontalTextAlignment="End" TextColor="#737891" FontSize="13" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Cursos em andamento -->
+            <Label Text="Cursos em andamento" FontSize="19" FontAttributes="Bold" />
+            <VerticalStackLayout x:Name="InProgressStack" Spacing="10" />
+
+            <!-- Recomendações -->
+            <Label Text="Recomendados para seu perfil" FontSize="19" FontAttributes="Bold" />
+            <VerticalStackLayout x:Name="RecommendedStack" Spacing="10" />
+
+            <!-- ODS -->
+            <Border BackgroundColor="#E7F7F3" Padding="16" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="🌍 Impacto Social e ODS" FontAttributes="Bold" TextColor="#1F5950" />
+                    <Label Text="Capacitação alinhada aos ODS 4 (Educação), 8 (Trabalho Decente), 9 (Inovação) e 10 (Redução das Desigualdades)."
+                           TextColor="#346B62" FontSize="12" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkillUpPlus2030.Views.ProfilePage"
+             Title="Meu Perfil"
+             BackgroundColor="#F5F6FC">
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="16">
+            <Label Text="Meu Perfil" FontSize="26" FontAttributes="Bold" />
+
+            <Border BackgroundColor="White" Padding="18" StrokeThickness="0" StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="Nome completo" FontAttributes="Bold" FontSize="13" />
+                    <Entry x:Name="NameEntry" Placeholder="Seu nome" />
+
+                    <Label Text="E-mail cadastrado" FontAttributes="Bold" FontSize="13" />
+                    <Entry x:Name="EmailEntry" IsEnabled="False" TextColor="#737891" />
+
+                    <Label Text="Área de interesse" FontAttributes="Bold" FontSize="13" />
+                    <Picker x:Name="InterestPicker">
+                        <Picker.Items>
+                            <x:String>Inteligência Artificial</x:String>
+                            <x:String>Tecnologia</x:String>
+                            <x:String>Sustentabilidade</x:String>
+                            <x:String>Gestão e Soft Skills</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label Text="Meta profissional" FontAttributes="Bold" FontSize="13" />
+                    <Entry x:Name="GoalEntry" Placeholder="Ex.: Aprender IA aplicada ao mercado" />
+
+                    <Button Text="Salvar alterações" Clicked="OnSaveProfileClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="#E7F7F3" Padding="16" StrokeThickness="0" StrokeShape="RoundRectangle 18">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Sobre o SkillUpPlus 2030+" FontAttributes="Bold" TextColor="#1F5950" />
+                    <Label Text="Aplicativo acadêmico de requalificação profissional e inclusão digital (ODS 4, 8, 9 e 10)."
+                           TextColor="#346B62" FontSize="12" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
